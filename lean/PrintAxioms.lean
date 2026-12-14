@@ -1,0 +1,121 @@
+/-
+Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+-/
+module
+
+import MaxwellCapacity
+import RegistrySolution
+
+#check @PassiveRelay.simultaneous_transmission
+#print axioms PassiveRelay.simultaneous_transmission
+
+#check @MaxwellCapacity.thm_2_1_kelvin_inversion_exact
+#print axioms MaxwellCapacity.thm_2_1_kelvin_inversion_exact
+
+#check @MaxwellCapacity.thm_2_2_near_field_tightening_4a_over_g
+#print axioms MaxwellCapacity.thm_2_2_near_field_tightening_4a_over_g
+
+#check @MaxwellCapacity.thm_2_3_Ta_entry_and_norm_bounds
+#print axioms MaxwellCapacity.thm_2_3_Ta_entry_and_norm_bounds
+
+#check @MaxwellCapacity.thm_2_4_Ua_inverse_and_strip_bounds
+#print axioms MaxwellCapacity.thm_2_4_Ua_inverse_and_strip_bounds
+
+#check @MaxwellCapacity.thm_2_5_negligible_ideal_stability
+#print axioms MaxwellCapacity.thm_2_5_negligible_ideal_stability
+
+#check @MaxwellCapacity.thm_7_1_sommerfeld_contour_ibp
+#print axioms MaxwellCapacity.thm_7_1_sommerfeld_contour_ibp
+
+#check @MaxwellCapacity.thm_3_1_slope_iff_count
+#print axioms MaxwellCapacity.thm_3_1_slope_iff_count
+
+#check @MaxwellCapacity.thm_3_2_waterfilling_capacity_asymptotics
+#print axioms MaxwellCapacity.thm_3_2_waterfilling_capacity_asymptotics
+
+#check @MaxwellCapacity.thm_4_1_derjaguin_integral_exact
+#print axioms MaxwellCapacity.thm_4_1_derjaguin_integral_exact
+
+#check @MaxwellCapacity.thm_4_2_anisotropic_orientation_ordering
+#print axioms MaxwellCapacity.thm_4_2_anisotropic_orientation_ordering
+
+#check @MaxwellCapacity.thm_4_3_maxwell_evanescent_projector
+#print axioms MaxwellCapacity.thm_4_3_maxwell_evanescent_projector
+
+#check @MaxwellCapacity.thm_5_1_self_operator_bound_integrals
+#print axioms MaxwellCapacity.thm_5_1_self_operator_bound_integrals
+
+#check @MaxwellCapacity.thm_5_2_passive_reciprocal_ball
+#print axioms MaxwellCapacity.thm_5_2_passive_reciprocal_ball
+
+#check @MaxwellCapacity.thm_5_3_lax_milgram_multirelay_wellposed
+#print axioms MaxwellCapacity.thm_5_3_lax_milgram_multirelay_wellposed
+
+#check @MaxwellCapacity.thm_5_9_log_volume_to_capacity_rate
+#print axioms MaxwellCapacity.thm_5_9_log_volume_to_capacity_rate
+
+#check @MaxwellCapacity.thm_5_4_collinear_relay_amplification
+#print axioms MaxwellCapacity.thm_5_4_collinear_relay_amplification
+
+#check @MaxwellCapacity.thm_5_5_schur_dressing_and_poynting
+#print axioms MaxwellCapacity.thm_5_5_schur_dressing_and_poynting
+
+#check @MaxwellCapacity.thm_5_6_poly_anticoncentration_arc
+#print axioms MaxwellCapacity.thm_5_6_poly_anticoncentration_arc
+
+#check @MaxwellCapacity.thm_5_7_principal_angle_symmetric_involution
+#print axioms MaxwellCapacity.thm_5_7_principal_angle_symmetric_involution
+
+#check @MaxwellCapacity.thm_5_8_weyl_horn_capacity_majorization
+#print axioms MaxwellCapacity.thm_5_8_weyl_horn_capacity_majorization
+
+#check @MaxwellCapacity.thm_6_1_gravity_radial_moment_ratio
+#print axioms MaxwellCapacity.thm_6_1_gravity_radial_moment_ratio
+
+#check @MaxwellCapacity.thm_6_2_gravity_two_term_asymptotics
+#print axioms MaxwellCapacity.thm_6_2_gravity_two_term_asymptotics
+
+#check @MaxwellCapacity.thm_6_3_gravity_array_capture_fraction
+#print axioms MaxwellCapacity.thm_6_3_gravity_array_capture_fraction
+
+#check @MaxwellCapacity.thm_6_4_variance_equalization_jensen
+#print axioms MaxwellCapacity.thm_6_4_variance_equalization_jensen
+
+#check @MaxwellCapacity.prop_6_1_binary_protocol_ceiling
+#print axioms MaxwellCapacity.prop_6_1_binary_protocol_ceiling
+
+#check @MaxwellCapacity.nv_scalar_helmholtz_input
+#print axioms MaxwellCapacity.nv_scalar_helmholtz_input
+
+#check @MaxwellCapacity.nv_vector_maxwell_input
+#print axioms MaxwellCapacity.nv_vector_maxwell_input
+
+#check @MaxwellCapacity.nv_curvature_aperture_input
+#print axioms MaxwellCapacity.nv_curvature_aperture_input
+
+#check @MaxwellCapacity.nv_single_relay_input
+#print axioms MaxwellCapacity.nv_single_relay_input
+
+#check @MaxwellCapacity.nv_multirelay_input
+#print axioms MaxwellCapacity.nv_multirelay_input
+
+#check @MaxwellCapacity.nv_gravitational_channel_input
+#print axioms MaxwellCapacity.nv_gravitational_channel_input
+
+#check @MaxwellCapacity.thm_1_scalar_helmholtz
+#print axioms MaxwellCapacity.thm_1_scalar_helmholtz
+
+#check @MaxwellCapacity.thm_2_vector_maxwell
+#print axioms MaxwellCapacity.thm_2_vector_maxwell
+
+#check @MaxwellCapacity.thm_3_anisotropic_curvature
+#print axioms MaxwellCapacity.thm_3_anisotropic_curvature
+
+#check @MaxwellCapacity.thm_4_single_passive_relay
+#print axioms MaxwellCapacity.thm_4_single_passive_relay
+
+#check @MaxwellCapacity.thm_5_multirelay_network
+#print axioms MaxwellCapacity.thm_5_multirelay_network
+
+#check @MaxwellCapacity.thm_6_gravitational_capacity
+#print axioms MaxwellCapacity.thm_6_gravitational_capacity

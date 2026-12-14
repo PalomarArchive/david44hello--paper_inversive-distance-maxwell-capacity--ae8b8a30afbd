@@ -1,0 +1,107 @@
+version: v0.4
+project:
+  name: Simultaneous determinant bounds under interference for one fixed passive reciprocal relay
+  description: >-
+    Lean constructs one strictly passive reciprocal susceptibility for
+    a nonlocal relay on a complex Hilbert space. Given the conjugation,
+    reciprocal self-interaction with nonnegative imaginary quadratic form,
+    all test data and any positive ceiling on the response norm, a single
+    reciprocal response T works in all sufficiently large dimensions.
+    The scattered determinant and the determinant after adding an arbitrary
+    direct matrix both retain the product of the two leg determinant moduli
+    up to a factor (c/(n+1)^15)^n for some c > 0. A second family of
+    tests simultaneously retains its direct determinant modulus up to
+    the same factor. For nonzero references this costs at most O(n log n)
+    in log volume. This is the construction underlying the lower bound
+    in Theorem 4. Maxwell singular asymptotics, channel capacities and
+    upper bounds are separate from this comparison.
+  authors: [Dave Goel]
+  license: Apache-2.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [math.FA, math-ph]
+  msc2020: [47B06, 78A45, 94A40]
+sources:
+- title: Inversive Distance Governs 3D Maxwell Capacity, and Passive Relays Amplify It Arbitrarily
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25162744
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25162744
+  relationship: adapts
+  note: >-
+    Version 1.06, Sections 5.1 and 5.2, Theorem 4. Source lines 559–568
+    give the passive ball and 600–612 give the determinant construction
+    including the common rotation. The comparison allows arbitrary changing
+    orthonormal frame pairs and gives an explicit polynomial loss per mode.
+- title: Bounds on the Coupling Strengths of Communication Channels and Their Information Capacities
+  authors: [Zeyu Kuang, David A. B. Miller, Owen D. Miller]
+  id: 10.1109/TAP.2025.3533263
+  type: paper
+  location: https://doi.org/10.1109/TAP.2025.3533263
+  relationship: background
+  note: >-
+    Section V asks how external scatterers can change the decay of
+    channel strengths and the attainable information throughput.
+    The compared proof assumes no capacity bound from this work.
+status:
+  completeness: partial
+  scope: >-
+    PassiveRelay.simultaneous_transmission is the only compared theorem.
+    It proves the operator realization and the three simultaneous
+    determinant inequalities with no assumed principal bases, phase choices,
+    log-volume inequalities or capacity bounds. RegistryChallenge contains
+    one comparison placeholder. RegistrySolution and the supporting library
+    have no open proofs or custom axioms. The 37 supporting declarations
+    include six deductions from explicit input structures. The separate
+    capacity deduction for Theorem 4 retains its pre-limit hypotheses.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    tool_setup: >-
+      Under the author's direction OpenAI Codex developed the simultaneous
+      determinant theorem and proof and prepared the comparison. Google
+      Gemini developed the supporting library, including its passive-ball
+      theorem and arc estimate. Separate OpenAI Codex and Google Gemini
+      sessions independently checked the statement and scope. No human
+      review is claimed.
+fidelity:
+  divergences: >-
+    A finite sum of reciprocal rank-one operators replaces the principal
+    bases in the paper. Haar invariance on a countable product of circles,
+    Fubini and Borel–Cantelli give one sequence of phases. A final common
+    rotation near one preserves both families. The norm ceiling applies
+    to T. The second pair of test vectors absorbs the two legs in the
+    direct-path compression. The result allows spatially nonlocal responses
+    and gives no assertion about local isotropic media or the full physical
+    capacity theorem.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  - Google Gemini
+  notes: >-
+    Independent sessions checked the conjugation and passivity conventions,
+    the order of quantifiers, the two test families, the norm ceiling and
+    the determinant bounds against Theorem 4.
+alignment:
+  namespace: PassiveRelay
+  statements:
+  - source: >-
+      Let K be an antilinear isometric involution on a complex Hilbert
+      space and S a bounded reciprocal operator with Im⟨x,Sx⟩ ≥ 0 for
+      every x. Reciprocity means K A* K = A. Fix b > 0. For every natural
+      n supply two orthonormal n-frames u,v, arbitrary n-tuples p,q and
+      arbitrary complex n by n matrices X,Y,D,F. There are bounded
+      reciprocal operators T and χ and constants η,c > 0, fixed across n,
+      such that ‖T‖ ≤ b, Im⟨x,χx⟩ ≥ η‖x‖² for every x, and for all e,j
+      the equation j = χ(e+Sj) is equivalent to j = Te. Write M(u,v,T)
+      for the matrix with entries ⟨v_i,T u_j⟩, R = Y M(u,v,T) X and
+      a = (c/(n+1)^15)^n. For all sufficiently large n, both |det R| and
+      |det(D+R)| are at least a |det Y| |det X|, and |det(F+M(p,q,T))|
+      is at least a |det F|.
+    lean: PassiveRelay.simultaneous_transmission
+    module: RegistryChallenge
+    status: proved
