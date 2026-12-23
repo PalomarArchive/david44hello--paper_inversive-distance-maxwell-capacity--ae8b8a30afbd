@@ -1,0 +1,260 @@
+version: v0.4
+project:
+  name: >-
+    Inversive distance and the capacity of Maxwell channels, passive relays and gravity
+  description: >-
+    20 compared statements on the integral operators and channels of the source paper. No theorem of
+    others is a hypothesis. Setting: k is the wave number: k >= 0 in Theorem 1, and k > 0 in every
+    other statement in which it occurs. All balls have positive radius, and different balls are
+    disjoint as closed balls, a + b < dist for the distance of the centers. Bodies are bounded and
+    measurable. The power P, the total mass, the gaps and the variance of the noise are positive. A
+    network has at least one relay, and strictly passive means one eta > 0 for all relays. In
+    Theorem 3 the sum of the second derivatives is positive definite. For two disjoint closed balls
+    of radii a, b > 0 with centers at distance d > a + b let h be the inversive distance, cosh h =
+    (d^2 - a^2 - b^2)/(2ab). (1) Theorem 1: for the kernel e^(ik|x-y|)/|x-y| between the spheres of
+    the two balls and every real k >= 0 the singular values satisfy -ln s_n / sqrt(n) -> h. (2)
+    Theorem 2: for the electric dyadic Green operator between the two balls and k > 0 the limit is
+    h/sqrt(2), for volume currents, surface currents, tangential surface currents and the two mixed
+    cases, the number N(t) of singular values above e^(-t) is asymptotic to 2t^2/h^2, and the
+    capacity C(P) with mean squared source norm at most P and independent circular complex Gaussian
+    noise of variance 1 in each output mode is asymptotic to (ln P)^3/(6h^2) nats. For scalar
+    densities on the balls the limits are h, t^2/h^2 and (ln P)^3/(12h^2). (3) Theorem 3, k > 0: for
+    two bounded measurable bodies on two sides of a plane whose closures meet in one point and which
+    are bounded near this point by the graphs of two nonnegative C^2 functions, let H be the sum of
+    the second derivatives of these functions there, and let H be positive definite. If one body is
+    moved away by a gap g that closes, then g times the upper and the lower limit of N(t)/t^2 tend
+    to p/(2 sqrt(det H)), and g times those of C(P)/(ln P)^3 to p/(24 sqrt(det H)), with p = 2 for
+    Maxwell and p = 1 for scalar densities. Remarks: two balls, the best orientation, flat faces.
+    (4) Lemma 5.1, k > 0: the self-operator of a bounded measurable body with its contact term, an
+    explicit bound for its norm, reciprocity and nonnegative radiated power. (5) Theorem 4, k > 0:
+    for a third ball, disjoint from the other two, with one fixed strictly passive reciprocal
+    nonlocal material the lower and the upper limit of C(P)/(ln P)^3 lie between max(c_0, c_1) and
+    c_0 + c_1, where c_0 = 1/(6 h_AB^2) and c_1 = 1/(6 (h_AC + h_CB)^2). The upper bound holds for
+    every bounded response, and c_1 is the best coefficient of the scattered part alone. For three
+    unit balls in a row with equal gaps the capacity at all large P is larger by any given factor
+    than without the relay, if the gaps are small enough. (6) Theorem 5, k > 0: for finitely many
+    relay balls, at least one, disjoint from each other and from the other two balls, with bounded
+    strictly passive materials, Im chi_i >= eta with one eta > 0, and with all mutual reflections
+    the scattering problem is well posed, and the sum of 1/(6 H(pi)^2) over the simple paths pi,
+    where H(pi) is the sum of the inversive distances along pi, is an upper bound for the upper
+    limit of C(P)/(ln P)^3. One fixed choice of strictly passive reciprocal materials brings the
+    lower limit at least to the value of the best simple path. (7) Theorem 6: for nonnegative masses
+    in one ball with fixed total mass M > 0 and with the center of mass at the center of the ball,
+    the best r orthonormal readings of the Newtonian normal acceleration on the sphere of a second
+    disjoint ball, and independent real Gaussian noise of standard deviation sigma in each reading,
+    the capacity is sum_(j<=r) [L - h l_j - kappa ln L]_+ + O(L^2) with L = ln(1/sigma), uniformly
+    in r. Here l_1 <= l_2 <= ... are the degrees 0, 1, 2, ..., each degree l listed 2l + 1 times,
+    kappa = 1 for general masses, and kappa = 2 for densities with a fixed bound above the mean
+    density M/vol(B_a). For r = infinity the two leading terms are given, and if min(1, r h^2/L^2)
+    tends to t, then r readings capture the part 3t - 2t^(3/2) of the full capacity. (8) Proposition
+    6.1: two symbols carry at most one bit for each use. (9) Remark 3.2: for equal spheres of radius
+    a at a gap g that closes, the coefficient of the concentric bound is larger by a factor
+    asymptotic to 4a/g. (10) For P > 0 the capacity, defined by mutual information, equals the
+    supremum over all ways to divide the power, and between bounded measurable sets at positive
+    distance the operators exist and have the printed kernels.
+  authors: [Dave Goel]
+  license: Apache-2.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [math-ph, math.FA, cs.IT]
+  msc2020: [47B06, 78A45, 94A40, 35J05]
+sources:
+- title: "Inversive Distance Governs 3D Maxwell Capacity, and Passive Relays Amplify It Arbitrarily"
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25162744
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25162744
+  relationship: formalizes
+  note: >-
+    Preprint. First version December 13, 2026. All numbers are those of version 3. The formalization
+    covers Theorems 1 to 6, Proposition 6.1, Lemma 5.1, Remark 3.2 and the remark after Theorem 3.
+- title: "Bounds on the Coupling Strengths of Communication Channels and Their Information Capacities"
+  authors: [Zeyu Kuang, David A. B. Miller, Owen D. Miller]
+  id: 10.1109/TAP.2025.3533263
+  type: paper
+  location: https://doi.org/10.1109/TAP.2025.3533263
+  relationship: background
+  note: >-
+    IEEE Trans. Antennas Propag. 73 (2025), 3959-3974. Section V asks whether scatterers can change
+    the capacity. The concentric bound in Remark 3.2 comes from this paper. No result of it is a
+    hypothesis.
+- title: "Unblockable communication with gravity"
+  authors: [A. J. Groszek, C. W. Woffinden, M. D. Harvey, A. G. White, M. J. Davis]
+  id: 10.1126/sciadv.aee0802
+  type: paper
+  location: https://doi.org/10.1126/sciadv.aee0802
+  relationship: background
+  note: >-
+    Sci. Adv. 12 (2026), eaee0802. The experiment behind Theorem 6 and Proposition 6.1. No result of
+    it is a hypothesis.
+related_formalizations:
+- id: https://github.com/david44hello/paper_inversive-distance-maxwell-capacity/tree/v2.01/lean
+  relationship: builds-on
+  note: >-
+    The Lean files published with earlier versions of the same paper, PALOMAR-2026-12-18-000029. They
+    prove the determinant bounds for one relay. The six theorems stand there only with explicit
+    inputs. The present library proves these inputs and reuses some of the files in Relays and
+    Gravity.
+- id: https://github.com/TauCetiProject/TauCeti/tree/040e460d13a512f97280ca701265d75f71114490
+  relationship: builds-on
+  note: >-
+    Tau Ceti by the Tau Ceti contributors, Apache License 2.0. The 12 files in
+    MaxwellCapacity/TauCeti are copies with other import lines. They compare approximation numbers
+    with singular values.
+- id: https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2
+  relationship: builds-on
+  note: >-
+    MaxwellCapacity/External/KLTools.lean is a copy of one file with rules for the Kullback-Leibler
+    divergence, Apache License 2.0.
+- id: https://github.com/google-deepmind/formal-papers/tree/147a587fa6107c25dde3dc9ec88d9af9872530c8
+  relationship: builds-on
+  note: >-
+    The divergence of two Gaussian laws in MaxwellCapacity/Capacity/CapGauss.lean follows a proof in
+    PaperLib, Apache License 2.0.
+prover:
+  name: Lean
+  version: v4.35.0
+dependencies:
+- name: mathlib
+  version: v4.35.0
+artifacts:
+  lean_root: .
+  lean_toolchain: lean-toolchain
+  lakefile: lakefile.toml
+  lake_manifest: lake-manifest.json
+  challenge_module: RegistryChallenge
+  solution_module: RegistrySolution
+  comparator_config: comparator.json
+  verification_script: scripts/check.sh
+  readme: README.md
+  reading_guide: WHAT_TO_READ.md
+  claim_map: CLAIM_MAP.tsv
+  axiom_probe: PrintAxioms.lean
+  frozen_manifest: FROZEN_STATEMENTS_SHA256SUMS
+summary:
+  title: >-
+    Inversive distance and the capacity of Maxwell channels, passive relays and gravity
+  abstract: >-
+    Machine-checked proofs of the theorems of the source paper: the exact exponential decay of the
+    singular values and the exact growth of the capacity at high power for scalar waves and for
+    Maxwell's equations between two balls, the law of the curvature near contact, passive relays
+    and networks of relays that raise the capacity, and the capacity of messages sent by the
+    Newtonian field of a mass distribution. The proofs start from Mathlib, and no published theorem
+    is assumed.
+status:
+  scope: >-
+    The 20 compared statements cover Theorems 1 to 6 of the paper in all parts, Proposition 6.1,
+    Lemma 5.1, Remark 3.2 except its example with numbers, and the remark after Theorem 3. No step of
+    the paper's proofs and no theorem that the paper cites is a hypothesis. Lemma 2.1 stands inside
+    the proof of Theorem 1 and is not stated on its own. Lemma 3.1 and the formula for two prisms in
+    the proof of Theorem 3 are not in Lean, because the proofs there take another way. The
+    numerical computations of Section 7, the explicit value for the unit ball after Lemma 5.1, the open
+    questions and the discussion are not formalized. Remark 3.2 compares the coefficients of the two bounds.
+    The concentric bound of Kuang, Miller and Miller itself is not proved in Lean. In the remark after
+    Theorem 3 the flat faces are squares. The last words of that remark, that positive definiteness of H
+    cannot be dropped, are not a compared statement: at gap zero the square faces meet in a square and not
+    in one point. RegistryChallenge.lean has 20 open proofs, one for each compared statement. The library
+    and RegistrySolution.lean have none. CLAIM_MAP.tsv lists the scope of each statement.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    models: [Claude, Gemini, ChatGPT]
+    tool_setup: "Written with the help of AI: Claude, Gemini and ChatGPT wrote the Lean files."
+fidelity:
+  divergences: >-
+    Singular values are defined as approximation numbers. In Theorem 4 (1) the supremum over the
+    responses with a given norm bound stands inside the limit of high power. Theorem 4 (3) is also
+    stated for the capacity itself: for every factor N there is a gap below which it holds. Remark
+    3.2 has an explicit error. For flat faces Lean has an upper bound with the constant 10^6 and a
+    lower bound that tends to infinity after multiplication with the gap. Several proofs differ from
+    those of the paper. WHAT_TO_READ.md has the details.
+review:
+  status: agent-reviewed
+  reviewers: [Claude]
+  notes: "Claude compared each Lean statement in this entry with the paper. Lean's kernel and lake comparator checked the proofs."
+alignment:
+  namespace: MaxwellCapacity
+  statements:
+  - source: "Theorem 1, singular values of the scalar kernel between the spheres of two disjoint closed balls."
+    lean: MaxwellCapacity.theorem1
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2, singular values, count and capacity for Maxwell and for scalar densities."
+    lean: MaxwellCapacity.theorem2
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 3, bodies near contact."
+    lean: MaxwellCapacity.theorem3
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 4 (1) and (2), one passive relay."
+    lean: MaxwellCapacity.theorem4
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 4 (3), three unit balls in a row with equal gaps."
+    lean: MaxwellCapacity.theorem4_collinear
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 5 (1), every nonempty subsystem of bounded strictly passive relays is well posed."
+    lean: MaxwellCapacity.theorem5_wellposed
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 5 (2), upper bound by the sum over the simple paths."
+    lean: MaxwellCapacity.theorem5_upper
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 5 (2), lower bound by the best simple path."
+    lean: MaxwellCapacity.theorem5_lower
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 6, capacity of positive sources in Newtonian gravity, center of mass at the center of the ball."
+    lean: MaxwellCapacity.theorem6
+    module: RegistryChallenge
+    status: proved
+  - source: "Proposition 6.1, two symbols."
+    lean: MaxwellCapacity.proposition6_1
+    module: RegistryChallenge
+    status: proved
+  - source: "The operators of the theorems are integral operators with the printed kernels."
+    lean: MaxwellCapacity.hasKernels_of_apart
+    module: RegistryChallenge
+    status: proved
+  - source: "For P > 0 the capacity is the supremum over all ways to divide the power."
+    lean: MaxwellCapacity.capacity_eq_power_allocation
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2, the tangential fields have an orthogonal projection."
+    lean: MaxwellCapacity.hasOrthogonalProjection_tangential
+    module: RegistryChallenge
+    status: proved
+  - source: "Remark after Theorem 3, two balls."
+    lean: MaxwellCapacity.remark_two_balls
+    module: RegistryChallenge
+    status: proved
+  - source: "Remark after Theorem 3, the best orientation."
+    lean: MaxwellCapacity.remark_orientation
+    module: RegistryChallenge
+    status: proved
+  - source: "Remark after Theorem 3, flat parallel faces, upper bound."
+    lean: MaxwellCapacity.remark_flat_faces
+    module: RegistryChallenge
+    status: proved
+  - source: "Remark after Theorem 3, parallel square faces: g times the lower limit of N(t)/t^2 tends to infinity as the gap closes. At gap zero these faces meet in a square and not in one point, so the case of a singular H with contact in one point is not treated in Lean."
+    lean: MaxwellCapacity.remark_flat_faces_unbounded
+    module: RegistryChallenge
+    status: proved
+  - source: "Lemma 5.1, for k > 0 an explicit bound for the norm of the self-operator, with reciprocity and nonnegative radiated power."
+    lean: MaxwellCapacity.selfOp_properties
+    module: RegistryChallenge
+    status: proved
+  - source: "Section 5.1, on smooth currents with compact support inside the body the self-operator is the printed operator with its contact term."
+    lean: MaxwellCapacity.selfOp_eq_dyadic_operator
+    module: RegistryChallenge
+    status: proved
+  - source: "Remark 3.2, equal spheres at a small gap and the factor 4a/g."
+    lean: MaxwellCapacity.remark3_2
+    module: RegistryChallenge
+    status: proved

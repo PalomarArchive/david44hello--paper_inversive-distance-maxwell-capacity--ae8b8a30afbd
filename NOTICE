@@ -1,0 +1,15 @@
+Copyright (C) Dave Goel 2026--now.
+
+Some files in lean/MaxwellCapacity/ are taken from public libraries of other authors, or follow them.
+All of these are licensed under the Apache License, Version 2.0 (LICENSE):
+
+- lean/MaxwellCapacity/TauCeti/ (12 files): from Tau Ceti, https://github.com/TauCetiProject/TauCeti,
+  commit 040e460d13a512f97280ca701265d75f71114490. Each file names its authors at the top. The files
+  keep their names and folders. Only import lines and section headers were changed.
+- lean/MaxwellCapacity/External/KLTools.lean: from https://github.com/openai/math,
+  commit 25d68c071b4859f800ddbe07a3d51f37830104d2, file
+  lean/OAI/Probability/PosteriorReplicas/Information/KLTools.lean. A header and a title were added.
+- The divergence of two Gaussian laws in lean/MaxwellCapacity/Capacity/CapGauss.lean follows PaperLib by
+  The Formal Papers Authors (Google DeepMind), https://github.com/google-deepmind/formal-papers, file
+  PaperLib/InformationTheory/KullbackLeibler/Gaussian.lean, commit
+  147a587fa6107c25dde3dc9ec88d9af9872530c8. It was adapted to Lean 4.35.0.

@@ -1,0 +1,8 @@
+**/.lake/
+**/versions/
+*.log
+*.olean
+__pycache__/
+out/
+Scratch/
+.lake/

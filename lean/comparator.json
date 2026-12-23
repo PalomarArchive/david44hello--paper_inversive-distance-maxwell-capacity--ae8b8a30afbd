@@ -1,0 +1,33 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "MaxwellCapacity.theorem1",
+    "MaxwellCapacity.theorem2",
+    "MaxwellCapacity.theorem3",
+    "MaxwellCapacity.theorem4",
+    "MaxwellCapacity.theorem4_collinear",
+    "MaxwellCapacity.theorem5_wellposed",
+    "MaxwellCapacity.theorem5_upper",
+    "MaxwellCapacity.theorem5_lower",
+    "MaxwellCapacity.theorem6",
+    "MaxwellCapacity.proposition6_1",
+    "MaxwellCapacity.hasKernels_of_apart",
+    "MaxwellCapacity.capacity_eq_power_allocation",
+    "MaxwellCapacity.hasOrthogonalProjection_tangential",
+    "MaxwellCapacity.remark_two_balls",
+    "MaxwellCapacity.remark_orientation",
+    "MaxwellCapacity.remark_flat_faces",
+    "MaxwellCapacity.remark_flat_faces_unbounded",
+    "MaxwellCapacity.selfOp_properties",
+    "MaxwellCapacity.selfOp_eq_dyadic_operator",
+    "MaxwellCapacity.remark3_2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
